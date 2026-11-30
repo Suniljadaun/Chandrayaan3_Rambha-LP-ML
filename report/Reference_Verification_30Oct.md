@@ -41,3 +41,27 @@ Removed from the report: Andersson et al. 2015, Karniadakis et al. 2021, Lomidze
 - Scripts 11, 12 and 15 reproduced their saved tables, 15 within dropout randomness.
 
 Not rerun, and resting on the project record only: the Mars pre-training result (scripts 03 and 04 would overwrite outputs), and the 22.3% and 20.2% log-temperature comparison, for which no script exists.
+
+# Reference expansion (30 Nov 2026)
+
+The supervisor asked for authenticated references for the statements in the introduction and discussion. Eighteen sources were added, giving 29 references. Each one is cited in the text and listed in the references. Every DOI or URL in the list is a clickable link, and every in-text citation links to its entry. Bibliographic details were checked against Crossref, and every link was checked to resolve. The one exception is the PRADAN archive, which refuses scripted requests but opens in a browser. Lecture notes were not used.
+
+| Reference | Checked against | Supports (with the passage read) |
+|---|---|---|
+| Halekas et al. 2011, PSS 59, 1681 | Abstract and introduction (user-supplied) | No global field ("lacked a strong dipolar magnetic field"); photoelectrons from the surface and surface charging; Apollo-era surface data |
+| Choudhary et al. 2016, GRL 43, 10025 | Full text (user-supplied) | Tenuous exosphere; no permanent field; Luna 19/22 500–1000 cm⁻³; Chandrayaan-1 ~300 cm⁻³ |
+| Ando et al. 2012, JGR 117(A8) | Full text (user-supplied) | SELENE: no stable ionosphere comparable to Luna 19/22 near the terminator. The article number is not confirmed, so only the volume, issue and DOI are cited. |
+| Wieczorek et al. 2023, RiMG 89, 207 | Full text | The dynamo "ceased sometime between ~1.92 and ~0.80 Ga" |
+| ISRO 2023a, 2023b (agency pages) | Full page | Soft landing on 23 Aug 2023; 5 cm spherical probe on a 1 m boom on the upper deck; −12 to +12 V in 0.1 V steps |
+| Merlino 2007, Am. J. Phys. 75, 1078 | Full text | Exponential retardation region; Te from the slope; current rises above Vp through sheath expansion |
+| Whipple 1981, Rep. Prog. Phys. 44, 1197 | Full text | OML is "the largest currents" a sphere collects; sheath-limited currents are smaller (basis for α < 1) |
+| Wahlund et al. 2005, GRL 32, L20S09 | Full text | Cassini Langmuir probe; two-electron-component OML fits, one being spacecraft photoelectrons (Te ≈ 0.7 eV) |
+| Eriksson et al. 2007, SSR 128, 729 | Full text | Rosetta spherical probes; photoelectrons from the probe and spacecraft dominate in tenuous sunlit plasma |
+| Eriksson et al. 2017, A&A 605, A15 | Full text (arXiv 1705.08725) | Cold and warm electron populations seen by the Rosetta probes |
+| Engelhardt et al. 2018, A&A 616, A51 | Full text | Two-population sweep fits: "no reliable automatic procedure… uncertainties may be large" |
+| Grard 1973, JGR 78, 2885 | Full text | Probe measurements modified by photoemission; photoelectron sheath properties |
+| Kingma & Ba 2015; Loshchilov & Hutter 2017; Srivastava et al. 2014 | Full text | Adam; cosine annealing (Eq. 5); dropout |
+| Rao 1945 (1992 reprint) | Full text of the reprint | Variance of any unbiased estimate is at least 1/I (Cramér–Rao) |
+| Spearman 1904, Am. J. Psychol. 15, 72 | Crossref and a secondary source (Revelle) | Rank correlation. The original paper was not read. |
+
+Rejected: Bhattarai & Mishra 2017 (J Phys Astron, Trade Science Inc), because the publisher is widely listed as predatory and the paper was accepted on the day it was received. Chen and Conde lecture notes were also rejected as not standard sources. AdamW was not cited, because the code uses Adam with an L2 penalty, which the report now calls "L2 regularisation" instead of "weight decay".
